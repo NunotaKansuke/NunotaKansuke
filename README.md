@@ -39,6 +39,8 @@ A Bayesian framework for incorporating Galactic population models directly into 
 
 A fast binary-lens solution search pipeline based on precomputed Fourier atlases, combining global candidate searches with local refinement for large microlensing datasets.
 
+[Paper](https://arxiv.org/abs/2611.02326)
+
 ### [jacscanomaly](https://github.com/NunotaKansuke/jacscanomaly)
 
 Automated detection and characterization of short anomalies in microlensing light curves from residuals of single-lens fits.
@@ -57,7 +59,11 @@ Much of my current software development is aimed at connecting the individual st
 
 The goal is to make detailed microlensing analysis scalable to the volume and complexity of the **Roman Galactic Bulge Time Domain Survey**.
 
-## Selected publication
+## Selected publications
+
+**Nunota, K. (2026)**  
+[*Harmonic Angular Mapping Method for Binary Microlensing Grid Search*](https://arxiv.org/abs/2611.02326)  
+*arXiv:2611.02326*
 
 **Nunota, K. & Masuda, K. (2026)**  
 [*A Bayesian Inference Framework for Binary Lens Events Fully Incorporating Higher-Order Effects*](https://doi.org/10.3847/1538-3881/aeacc7)  
