@@ -68,3 +68,7 @@ The goal is to make detailed microlensing analysis scalable to the volume and co
 **Nunota, K. & Masuda, K. (2026)**  
 [*A Bayesian Inference Framework for Binary Lens Events Fully Incorporating Higher-Order Effects*](https://doi.org/10.3847/1538-3881/aeacc7)  
 *The Astronomical Journal*
+
+---
+
+*This profile README was drafted with assistance from OpenAI ChatGPT.*
