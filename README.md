@@ -27,17 +27,20 @@ Fast Python/C++ microlensing magnification and light-curve calculations with a d
 
 It supports binary and triple lenses, finite-source effects, limb darkening, parallax, orbital motion, and gradient-based inference.
 
-### [gapmoe](https://github.com/NunotaKansuke/gapmoe) · [Documentation](https://nunotakansuke.github.io/gapmoe/) · [Paper](https://doi.org/10.3847/1538-3881/aeacc7)
+### [gapmoe](https://github.com/NunotaKansuke/gapmoe)
+<sub>[Documentation](https://nunotakansuke.github.io/gapmoe/) · [Paper](https://doi.org/10.3847/1538-3881/aeacc7)</sub>
 
 A Bayesian framework for incorporating Galactic population models directly into microlensing inference.
 
 `gapmoe` provides event-rate-weighted priors for lens mass, distance, source properties, and other physical parameters.
 
-### [hamagri](https://github.com/NunotaKansuke/hamagri) · [Paper](https://arxiv.org/abs/2611.02326)
+### [hamagri](https://github.com/NunotaKansuke/hamagri)
+<sub>[Paper](https://arxiv.org/abs/2611.02326)</sub>
 
 A fast binary-lens solution search pipeline based on precomputed Fourier atlases, combining global candidate searches with local refinement for large microlensing datasets.
 
-### [jacscanomaly](https://github.com/NunotaKansuke/jacscanomaly) · [Documentation](https://jacscanomaly.readthedocs.io/)
+### [jacscanomaly](https://github.com/NunotaKansuke/jacscanomaly)
+<sub>[Documentation](https://jacscanomaly.readthedocs.io/)</sub>
 
 Automated detection and characterization of short anomalies in microlensing light curves from residuals of single-lens fits.
 
