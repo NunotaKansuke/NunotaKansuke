@@ -14,8 +14,6 @@ I develop open-source tools for microlensing inference and large-scale survey an
 | **[hamagri](https://github.com/NunotaKansuke/hamagri)** | Fourier-atlas search and refinement pipeline for finding binary-lens microlensing solutions. |
 | **[jacscanomaly](https://github.com/NunotaKansuke/jacscanomaly)** | Automated search and characterization of short anomalies in microlensing light curves. |
 | **[genulens](https://github.com/NunotaKansuke/genulens)** | Galactic-model-based microlensing event simulator, including event-rate calculations and population-model interfaces. |
-| **[pyAethra](https://github.com/NunotaKansuke/pyAethra)** | Automated event detection and characterization pipeline for Roman microlensing light curves. |
-| **[microeden](https://github.com/NunotaKansuke/microeden)** | Machine-learning toolkit for reproducible classification of irregular microlensing light curves and image cutouts. |
 
 ## Current focus
 
